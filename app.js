@@ -22,5 +22,5 @@ if(form)form.addEventListener('submit',async e=>{e.preventDefault();
   const j=await r.json().catch(()=>({}));
   if(r.ok&&j.ok!==false){out.textContent='Received — your reference is '+(j.id||'confirmed')+'. We reply by email, usually within one business day.';form.reset();track('lead_submit',{service:payload.service});}
   else{out.textContent='Please check the highlighted fields and try again.';track('lead_error');}
- }catch(err){out.innerHTML='Network hiccup — please email us instead: <a href="mailto:genzsolutions@proton.me" style="text-decoration:underline">genzsolutions@proton.me</a>';}
+ }catch(err){out.innerHTML='Network hiccup — please email us instead: <a href="mailto:genz-solutions@mailfence.com" style="text-decoration:underline">genz-solutions@mailfence.com</a>';}
  btn.disabled=false;});
