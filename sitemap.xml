@@ -1,17 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://amssh4.github.io/mdw-store/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/about.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/article-forgiving-habits.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/article-morning-page.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/article-paper-vs-apps.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/careers.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/contact.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/pricing.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/privacy.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/products.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/proof.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/refund.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/resources.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/terms.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://amssh4.github.io/mdw-store/catalog.html</loc></url><url><loc>https://amssh4.github.io/mdw-store/guide-pt-student-clinic-tools.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq></url><url><loc>https://amssh4.github.io/mdw-store/guide-clinic-organization-tools.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq></url><url><loc>https://amssh4.github.io/mdw-store/guide-study-tools-health-students.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq></url><url><loc>https://amssh4.github.io/mdw-store/guide-fitness-recovery-comfort.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq></url><url><loc>https://amssh4.github.io/mdw-store/guide-home-workout-basics.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq></url><url><loc>https://amssh4.github.io/mdw-store/guides.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq></url></urlset>
+  <url>
+    <loc>https://amssh4.github.io/genz-solutions/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://amssh4.github.io/genz-solutions/about.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://amssh4.github.io/genz-solutions/careers.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://amssh4.github.io/genz-solutions/catalog.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://amssh4.github.io/genz-solutions/contact.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://amssh4.github.io/genz-solutions/pricing.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://amssh4.github.io/genz-solutions/privacy.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://amssh4.github.io/genz-solutions/products.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://amssh4.github.io/genz-solutions/proof.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://amssh4.github.io/genz-solutions/refund.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://amssh4.github.io/genz-solutions/resources.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://amssh4.github.io/genz-solutions/terms.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+</urlset>
